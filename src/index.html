@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Weather API</title>
+  </head>
+  <body>
+    <div
+      id="app"
+      class="relative w-[414px] h-[420px] rounded-3xl block text-center my-5 mx-auto py-10 px-0 bg-gradient-to-b from-blue-400 to-blue-600 shadow-lg"
+    >
+      <!-- Search Bar -->
+      <div id="searchBar" class="flex py-0 px-10 mb-7.5">
+        <input
+          type="text"
+          id="searchBarInput"
+          placeholder="Search by city"
+          class="bg-transparent border-0 outline-none w-[90%] text-white border-b border-blue-200 placeholder: text-white/60"
+        />
+        <button onclick="getWeather()"
+          id="searchIcon"
+          class="border-0 text-white text-2xl bg-transparent"
+        >
+          <i class="fa fa-search" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <!-- Date & City -->
+      <div id="info" class="text-white">
+        <p id="date" class="date"></p>
+        <h3 id="city" class="text-4xl font-bold uppercase mt-2 mb-4"></h3>
+      </div>
+
+      <!-- Weather Image -->
+      <div id="tempImg" class="flex items-center justify-center"></div>
+
+      <!-- Description -->
+      <div id="description" class="text-white uppercase"></div>
+
+      <!-- Temp-->
+      <div id="temp" class="text-3xl text-white mt-2 mb-6"></div>
+
+      <!-- Extra Info -->
+      <div
+        id="extraInfo"
+        class="absolute bottom-[5px] w-full flex justify-around text-white pb-7"
+      >
+        <div class="col">
+          <div class="info">
+            <h5 class="text-1g uppercase">Highs</h5>
+            <p id="tempMax"></p>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="info">
+            <h5 class="text-1g uppercase">Lows</h5>
+            <p id="tempMin"></p>
+          </div>
+        </div>
+      </div>
+      <script src="./index.js"></script>
+    </div>
+  </body>
+</html>
